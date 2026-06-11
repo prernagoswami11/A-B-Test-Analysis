@@ -1,0 +1,17 @@
+Metric,Value
+Total Users (Control),"15,000"
+Total Users (Test),"15,000"
+Conversions (Control),"10,875"
+Conversions (Test),"11,570"
+Conversion Rate - Control (%),72.50
+Conversion Rate - Test (%),77.13
+Absolute Lift (%),4.63
+Relative Lift (%),6.39
+Chi-Square Statistic,85.2091
+P-Value,0.000000
+Statistical Significance,Yes
+Cohen's h (Effect Size),-0.1068
+Statistical Power (%),0.0
+Monthly Revenue Lift ($),"$393,833.33"
+Annual Revenue Lift ($),"$4,726,000.00"
+Recommendation,IMPLEMENT TEST VARIANT
